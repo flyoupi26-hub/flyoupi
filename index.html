@@ -1185,3 +1185,55 @@
                                 </div>
                                 <div>
                                     <span class="text-slate-400 block">Pilot Rating</span>
+[12/21/2026 3:59 AM] H. Q: <p data-en="Aligned with International Paragliding Pedagogical Standards (APPI / IPPI Framework)" data-ku="هاوئاهەنگ لەگەڵ ستانداردە نێودەوڵەتییەکانی فێربوونی پاراگلایدەر (APPI / IPPI)" data-ar="متوافق مع المعايير التعليمية الدولية للطيران الشراعي (APPI / IPPI)">Aligned with International Paragliding Pedagogical Standards (APPI / IPPI Framework)</p>
+            </div>
+        </div>
+    </footer>
+
+    <!-- MODAL 1: PILOT PROFILE DETAIL MODAL -->
+    <div id="pilot-modal" class="fixed inset-0 z-50 hidden bg-navy-950/75 backdrop-blur-sm flex items-center justify-center p-4">
+        <div class="bg-white rounded-2xl max-w-lg w-full overflow-hidden shadow-2xl border border-slate-200">
+            <div class="bg-navy-900 text-white px-6 py-5 flex justify-between items-center">
+                <div class="flex items-center gap-2.5">
+                    <i data-lucide="shield-check" class="w-5 h-5 text-emerald-400"></i>
+                    <span class="font-display font-bold text-lg">Official OUPI Pilot Dossier</span>
+                </div>
+                <button onclick="closeModal('pilot-modal')" class="text-slate-400 hover:text-white p-1 rounded-lg cursor-pointer">
+                    <i data-lucide="x" class="w-5 h-5"></i>
+                </button>
+            </div>
+            <div id="pilot-modal-body" class="p-6">
+                <!-- Filled dynamically -->
+            </div>
+        </div>
+    </div>
+
+    <!-- MODAL 2: SCHOOL / SITE INQUIRY MODAL -->
+    <div id="school-modal" class="fixed inset-0 z-50 hidden bg-navy-950/75 backdrop-blur-sm flex items-center justify-center p-4">
+        <div class="bg-white rounded-2xl max-w-lg w-full overflow-hidden shadow-2xl border border-slate-200">
+            <div class="bg-navy-900 text-white px-6 py-5 flex justify-between items-center">
+                <div>
+                    <span class="text-xs font-bold uppercase text-sky-400">Accredited Academy & Site</span>
+                    <h3 id="school-modal-title" class="font-display font-bold text-lg">Site & School Inquiry</h3>
+                </div>
+                <button onclick="closeModal('school-modal')" class="text-slate-400 hover:text-white p-1 rounded-lg cursor-pointer">
+                    <i data-lucide="x" class="w-5 h-5"></i>
+                </button>
+            </div>
+            <form id="school-inquiry-form" class="p-6 space-y-4">
+                <p id="school-modal-desc" class="text-xs text-slate-600 bg-slate-50 p-3 rounded-xl border border-slate-200"></p>
+                <div>
+                    <label class="block text-xs font-bold text-slate-700 uppercase mb-1">Your Full Name</label>
+                    <input type="text" required placeholder="e.g., Diyar Mahmood" class="w-full px-3.5 py-2.5 border border-slate-300 rounded-xl text-sm focus:ring-2 focus:ring-sky-500 focus:outline-none">
+                </div>
+                <div class="grid grid-cols-2 gap-3">
+                    <div>
+                        <label class="block text-xs font-bold text-slate-700 uppercase mb-1">Email / WhatsApp</label>
+                        <input type="text" required placeholder="+964 770 000 0000" class="w-full px-3.5 py-2.5 border border-slate-300 rounded-xl text-sm focus:ring-2 focus:ring-sky-500 focus:outline-none">
+                    </div>
+                    <div>
+                        <label class="block text-xs font-bold text-slate-700 uppercase mb-1">Inquiry Type</label>
+                        <select class="w-full px-3.5 py-2.5 border border-slate-300 rounded-xl text-sm bg-white focus:ring-2 focus:ring-sky-500 focus:outline-none">
+                            <option>Beginner Course (Level 1-2)</option>
+                            <option>Tandem Discovery Flight</option>
+                            <option>Site Briefing & Visiting Pilot</option>
